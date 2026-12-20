@@ -1,6 +1,6 @@
 # MIT EU — install repo
 
-Private-use Dalamud custom plugin repo for the MIT EU plugin (FFXIV, level 100 tank mitigation cues).
+Dalamud custom plugin repo for MIT EU: mitigation timer tracker for EU spreadsheets (following the most recent LDPU Mitigation spreadsheets).
 
 ## Install
 1. In game, open `/xlsettings` → **Experimental** → **Custom Plugin Repositories**.
