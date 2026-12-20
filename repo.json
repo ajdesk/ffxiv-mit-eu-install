@@ -1,0 +1,30 @@
+﻿[
+    {
+        "Author":  "Local",
+        "Name":  "MIT EU",
+        "InternalName":  "FFXIVMitCue",
+        "AssemblyVersion":  "0.1.0.0",
+        "Description":  "Personal fight timer and tank mitigation cue overlay.",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "tank",
+                     "mitigation",
+                     "overlay"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "Timed tank mitigation reminders for DMU and FRU.",
+        "AcceptsFeedback":  true,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "RepoUrl":  "https://github.com/ajdesk/ffxiv-mit-eu-install",
+        "DownloadCount":  0,
+        "LastUpdate":  1797785085,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/latest.zip"
+    }
+]
