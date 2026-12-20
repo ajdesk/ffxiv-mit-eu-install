@@ -1,4 +1,4 @@
-﻿# MIT EU — install repo
+# MIT EU — install repo
 
 Private-use Dalamud custom plugin repo for the MIT EU plugin (FFXIV, level 100 tank mitigation cues).
 
