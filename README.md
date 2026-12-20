@@ -1,6 +1,6 @@
 # MIT EU — install repo
 
-Dalamud custom plugin repo for MIT EU: mitigation timer tracker for EU spreadsheets (following the most recent LDPU Mitigation spreadsheets).
+Dalamud custom plugin repo for MIT EU: mitigation time tracker for EU spreadsheets (following the most recent LDPU Mitigation spreadsheets).
 
 ## Install
 1. In game, open `/xlsettings` → **Experimental** → **Custom Plugin Repositories**.
