@@ -3,7 +3,7 @@
         "Author":  "Sorc",
         "Name":  "MIT EU",
         "InternalName":  "FFXIVMitCue",
-        "AssemblyVersion":  "0.1.5.0",
+        "AssemblyVersion":  "0.1.7.0",
         "Description":  "Following the most recent LDPU Mitigation spreadsheets",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -22,7 +22,7 @@
         "IsTestingExclusive":  false,
         "RepoUrl":  "https://github.com/ajdesk/ffxiv-mit-eu-install",
         "DownloadCount":  0,
-        "LastUpdate":  1797789189,
+        "LastUpdate":  1797791747,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/latest.zip",
